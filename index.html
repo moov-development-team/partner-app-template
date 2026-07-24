@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Moov Money Hello App</title>
+    <!-- Google Fonts for premium design aesthetics -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- VConsole for debugging (development/staging only) -->
+    <script src="/vconsole.min.js"></script>
+    <script>
+      // Initialize VConsole for mobile preview debugging
+      var vConsole = new window.VConsole();
+    </script>
+  </head>
+  <body style="margin: 0; background-color: #0b0c10; font-family: 'Outfit', sans-serif;">
+    <div id="app"></div>
+
+    <!-- Super App SDK Scripts -->
+    <script src="/js-sdk.js"></script>
+    <!-- Mock JSSDK for local testing when outside Super App -->
+    <script>
+      const isNativeContainer = (typeof window.JSBridge !== 'undefined') || (typeof window.webkit !== 'undefined' && typeof window.webkit.messageHandlers !== 'undefined');
+      if (!isNativeContainer) {
+        document.write('<script src="/MM-bridge-mock.js"><\/script>');
+      }
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

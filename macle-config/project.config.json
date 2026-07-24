@@ -1,0 +1,9 @@
+{
+    "description": "Project Config File",
+    "compileType": "miniprogram",
+    "appid": "1783760400928",
+    "projectname": "Build",
+    "setting": {
+        "es5": true
+    }
+}
